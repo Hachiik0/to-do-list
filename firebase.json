@@ -1,0 +1,24 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "todo-firestore-praktik3",
+          "appId": "1:402081797552:android:fc07b77832f09f14bd3275",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "todo-firestore-praktik3",
+          "configurations": {
+            "android": "1:402081797552:android:fc07b77832f09f14bd3275"
+          }
+        }
+      }
+    }
+  },
+  "firestore": {
+    "rules": "firestore.rules"
+  }
+}
